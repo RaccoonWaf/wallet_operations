@@ -1,9 +1,34 @@
-.env
-.venv
-.venv/
-.env/
-env/
+# Virtual Environment
 venv/
-ENV/
-env.bak/
-venv.bak/
+env/
+.venv/
+
+# Environment variables
+.env
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Database
+*.db
+*.sqlite3
+
+# Alembic (если не хочешь миграции в репозитории — можно убрать)
+# alembic/versions/
+
+# Logs
+*.log
+logs/
+
+# OS
+.DS_Store
+Thumbs.db
