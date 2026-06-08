@@ -1,12 +1,22 @@
 from uuid import UUID
 
-from fastapi import APIRouter, Depends, HTTPException, status
+from fastapi import (
+    APIRouter,
+    Depends,
+    HTTPException,
+    status
+    )
 from sqlalchemy.ext.asyncio import AsyncSession
 
 from app.db.database import SessionLocal
-from app.schemas.wallet import WalletOperation, WalletResponse
-from app.services.wallet_service import perform_operation, get_wallet_balance
-
+from app.schemas.wallet import (
+    WalletOperation,
+    WalletResponse
+    )
+from app.services.wallet_service import (
+    get_wallet_balance,
+    perform_operation
+    )
 
 router = APIRouter(prefix="/api/v1/wallets", tags=["Wallets"])
 
